@@ -5,6 +5,7 @@
   - Validate user input values in real time as values are being entered
   - Throw error message/disable "OK" key when invalid inputs found
   - Fully commented GUI code using numpy style docstrings
+  - Pushed test_gui to master
   - Still need a good way to test this implementation
   - Eventually should add AIDE package to Autodesk store
 
