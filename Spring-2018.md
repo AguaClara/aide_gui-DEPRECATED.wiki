@@ -17,6 +17,6 @@
   - Add-in and the HTML/JavaScript code of the palette are able to communicate with each other via events
   - Completely focusing on working on palettes now, js and HTML
      - Adding cards, drop-down menus, tables, making UI more attractive
-  - Still need to import jinja2 through local packages, this is an issue
+  - Fixed importing jinja2 issue using absolute paths
 
   
