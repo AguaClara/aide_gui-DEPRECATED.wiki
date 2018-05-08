@@ -2,13 +2,13 @@ Welcome to the aide_gui wiki!
 
 # Design
 
-The GUI should be able to inspect what designs aide_draw can draw, and which aide_design can design and auto-generate the relative GUI buttons.
+The GUI should be able to inspect what designs aide_draw can draw, and which aide_design can design and auto-generate the relative GUI buttons based on the parameters in the YAML aide_template provides.
 The overall flow of the AIDE plugin's GUI should be intuitive and simple. There are three distinct tasks that the GUI aids in:
-1. Initiating designing of the plant
-2. Start drawing the plant from either the designed JSON or another one someone sent
-3. Start documenting the plant (choose a template/type of document) and send request off to aide_document
+1. Initiating designing of the plant by soliciting parameters from aide_template YAML
+2. Dynamically create fields based on inputted YAML
+3. Collect inputs from the user and compile into YAML file to be sent to aide_draw
 
-In one sense, the GUI does the same thing over and over again. It creates a button, prompts and collects data from the user, calls the relevant function with said data, and returns the result. The more abstractly you can define these tasks, the less replication you will have.
+In one sense, the GUI does the same thing over and over again. It creates a button, prompts and collects data from the user, calls the relevant function with said data, and returns the result. 
 
 Here is a link to the aide_gui design flowchart:
-https://docs.google.com/a/cornell.edu/drawings/d/1Wx0-HbvOSo6qYDUNG_nqSEbtwN5-B-4QEhm20BV67jw/edit?usp=sharing
+https://docs.google.com/drawings/d/1DvweosPbFcHC5EBA8NyRszKYvKysmAvs3Xz85_tdB_k/edit?usp=sharing
