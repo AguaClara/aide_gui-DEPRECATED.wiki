@@ -9,8 +9,8 @@
   - Still need a good way to test this implementation
   - Eventually should add AIDE package to Autodesk store
 
-- Converting to using palettes:
-  - Palette acts as a floating browser in Fusion 360
+- Converting to using palettes (HTML, js, Python):
+  - Palette acts as a floating browser in Fusion 360, more flexible than Python version above
   - Can be displayed while the user runs commands and interacts with Fusion 360
   - Not associated with a command and do not have the same lifetime rules that a command has
   - Can display anything in a palette in any way that you want, as long as you can define it using HTML
